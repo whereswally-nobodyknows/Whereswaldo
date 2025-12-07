@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$WALLY — PumpFun Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wally-animation">
+    <img src="https://i.imgur.com/FYqF2by.png" alt="Wally Running">
+</div>
+
+<header>
+    <h1>$WALLY</h1>
+    <p>The Meme You Can’t Find… Pumped By Degens.</p>
+</header>
+
+<section class="token-panel">
+    <div class="stat"><span>Market Cap:</span> $0.00 (Soon™)</div>
+    <div class="stat"><span>Holders:</span> 0 (Be early)</div>
+    <div class="stat"><span>Liquidity:</span> Locked Forever</div>
+</section>
+
+<section class="pump-box">
+    <h2>Buy $WALLY</h2>
+    <p>Send Wally to Valhalla.</p>
+    <a href="#" class="buy-btn">BUY NOW</a>
+</section>
+
+<section class="card">
+    <h2>Whitepaper (Funny)</h2>
+    <p>
+        $WALLY is a scientific document with absolutely no science.
+        Our mission is to make Wally impossible to miss by making him appear
+        everywhere — wallets, memes, timelines, and your sleep paralysis.
+    </p>
+</section>
+
+<section class="card">
+    <h2>The Vision</h2>
+    <p>
+        Wally becomes the final boss of Solana memes. He hides, we pump.
+        It's a spiritual experience.
+    </p>
+</section>
+
+<section class="card">
+    <h2>Tokenomics</h2>
+    <ul>
+        <li><strong>Total Supply:</strong> 1,000,000,000 WALLY</li>
+        <li><strong>Team Tokens:</strong> 0% (we are poor but loyal)</li>
+        <li><strong>Taxes:</strong> 0% (your ex taxes more)</li>
+        <li><strong>Utility:</strong> None. Zero. Nada.</li>
+    </ul>
+</section>
+
+<section class="card">
+    <h2>Roadmap</h2>
+    
+    <h3>Phase 1 — Hide Wally</h3>
+    <ul>
+        <li>Launch</li>
+        <li>Chaos memes</li>
+        <li>Twitter meltdown</li>
+    </ul>
+
+    <h3>Phase 2 — Find Wally</h3>
+    <ul>
+        <li>Community grows</li>
+        <li>Wally sightings</li>
+        <li>1,000 holders</li>
+    </ul>
+
+    <h3>Phase 3 — Wally Goes Global</h3>
+    <ul>
+        <li>NFTs</li>
+        <li>Mini game</li>
+        <li>10,000 holders</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 $WALLY — Still hiding.</p>
+</footer>
+
+</body>
+</html>
